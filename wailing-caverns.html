@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wailing Caverns Warlock Card</title>
+<script>const whTooltips = {colorLinks: true, iconizeLinks: true, renameLinks: false, iconSize: 'small'};</script>
+<script src="https://wow.zamimg.com/js/tooltips.js"></script>
+<style>
+  @page { size: landscape; margin: 0.35in; }
+  /* Layout: header band, route strip, boss grid, trash and quest columns, footer sources */
+  :root {
+    --bg: #101a16;
+    --panel: #16251f;
+    --panel-2: #1c2f27;
+    --line: #2c4a3d;
+    --moss: #8fd16a;
+    --bone: #e9e2cf;
+    --muted: #a3b5a8;
+    --amber: #e6b655;
+    --danger: #ec8c72;
+    --link: #f0c75e;
+    --shadow: #b69cf0;
+    --display: Georgia, "Times New Roman", serif;
+    --body: "Segoe UI", system-ui, -apple-system, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--bone);
+    font: 13px/1.45 var(--body);
+    padding: 18px;
+  }
+  a { color: var(--link); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .card { max-width: 1400px; margin: 0 auto; }
+  header {
+    display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap;
+    border-bottom: 2px solid var(--moss); padding-bottom: 10px; margin-bottom: 14px;
+  }
+  h1 { margin: 0; font: 700 26px/1.1 var(--display); letter-spacing: .02em; }
+  h1 small { display: block; font: 600 12px var(--body); color: var(--moss); letter-spacing: .12em; text-transform: uppercase; margin-bottom: 4px; }
+  .meta { display: flex; gap: 8px; flex-wrap: wrap; }
+  .pill { background: var(--panel-2); border: 1px solid var(--line); border-radius: 4px; padding: 3px 9px; font-size: 12px; color: var(--muted); }
+  .pill b { color: var(--bone); font-weight: 600; }
+  h2 {
+    margin: 0 0 8px; font: 600 12px var(--body); letter-spacing: .14em; text-transform: uppercase; color: var(--moss);
+  }
+  section { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 12px 14px; min-width: 0; }
+  .route { margin-bottom: 14px; }
+  .route ol { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 6px 4px; align-items: center; }
+  .route li { background: var(--panel-2); border: 1px solid var(--line); border-radius: 4px; padding: 3px 9px; }
+  .route li.sep { background: none; border: 0; color: var(--muted); padding: 0 2px; }
+  .route li.rare { border-style: dashed; color: var(--muted); }
+  .route p { margin: 8px 0 0; color: var(--muted); }
+  .bosses { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; margin-bottom: 14px; }
+  .boss h3 { margin: 0 0 6px; font: 700 16px var(--display); display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
+  .boss h3 span { font: 600 11px var(--body); color: var(--muted); letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; }
+  ul { margin: 0; padding-left: 18px; }
+  li { margin: 2px 0; }
+  .tag { display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; padding: 0 5px; border-radius: 3px; margin-right: 4px; }
+  .tag.int { background: #2e4a1f; color: var(--moss); }
+  .tag.warn { background: #4e2a22; color: var(--danger); }
+  .tag.lock { background: #2f2650; color: var(--shadow); }
+  .tag.loot { background: #4a3a14; color: var(--amber); }
+  .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); gap: 12px; margin-bottom: 14px; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: left; vertical-align: top; padding: 5px 6px; border-bottom: 1px solid var(--line); }
+  th { font: 600 11px var(--body); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  tr:last-child td { border-bottom: 0; }
+  .wrap { overflow-x: auto; }
+  .note { color: var(--muted); }
+  .quest-row td:first-child { white-space: nowrap; }
+  footer { color: var(--muted); font-size: 11px; border-top: 1px solid var(--line); padding-top: 8px; }
+  footer a { color: var(--muted); text-decoration: underline; }
+  @media print {
+    :root { --bg: #fff; --panel: #fff; --panel-2: #f1f1ec; --line: #c9cfc7; --moss: #2f6b1a; --bone: #1a1a1a; --muted: #555; --link: #8a5a00; --danger: #a33a22; --amber: #7a5500; --shadow: #4b2fa0; }
+    body { padding: 0; font-size: 11px; }
+    .tag.int { background: #e1efd6; } .tag.warn { background: #f6ddd5; } .tag.lock { background: #e6e0f6; } .tag.loot { background: #f4e8c8; }
+    section { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<div class="card">
+
+<header>
+  <h1><small>Warlock &middot; ranged DPS card</small>Wailing Caverns</h1>
+  <div class="meta">
+    <span class="pill"><b>The Barrens</b> &middot; cave at 46.0, 36.3</span>
+    <span class="pill">Group finder <b>15 to 24</b></span>
+    <span class="pill"><b>8</b> bosses + 1 rare</span>
+    <span class="pill">Clear <b>30 to 40 min</b></span>
+    <span class="pill">Plan on <b>2 runs</b> for hides and drinks</span>
+  </div>
+</header>
+
+<section class="route">
+  <h2>Route</h2>
+  <ol>
+    <li>Outer cavern elites</li><li class="sep">&rarr;</li>
+    <li>Portal</li><li class="sep">&rarr;</li>
+    <li>Lady Anacondra</li><li class="sep">&rarr;</li>
+    <li>Lord Cobrahn (left wing)</li><li class="sep">&rarr;</li>
+    <li>Kresh (stream)</li><li class="sep">&rarr;</li>
+    <li>Lord Pythas</li><li class="sep">&rarr;</li>
+    <li>Lord Serpentis</li><li class="sep">&rarr;</li>
+    <li>Skum</li><li class="sep">&rarr;</li>
+    <li>Verdan</li><li class="sep">&rarr;</li>
+    <li>Escort, Mutanus</li>
+    <li class="rare">Deviate Faerie Dragon (rare, random)</li>
+  </ol>
+  <p>Non-linear maze of ledges and tunnels, with one gap you must jump. After Verdan, drop into the pool behind him to return to the entrance, then start the Disciple of Naralex escort. Do the escort last, once all four Fang lords are down.</p>
+</section>
+
+<div class="bosses">
+
+  <section class="boss">
+    <h3>Lady Anacondra <span>Fang lord</span></h3>
+    <ul>
+      <li>Spawns at a random ritual circle on the upper ledges of the central cavern, with Druids and raptors nearby.</li>
+      <li><span class="tag int">Interrupt</span><a href="https://www.wowhead.com/forever/spell=700">Sleep</a>, <a href="https://www.wowhead.com/forever/spell=9532">Lightning Bolt</a>, <a href="https://www.wowhead.com/forever/spell=5187">Healing Touch</a>. Sleep never targets the tank.</li>
+      <li><a href="https://www.wowhead.com/forever/spell=8148">Thorns Aura</a> only punishes physical attackers.</li>
+      <li><span class="tag loot">Quest</span><a href="https://www.wowhead.com/forever/item=9739">Gem of Anacondra</a></li>
+    </ul>
+  </section>
+
+  <section class="boss">
+    <h3>Lord Cobrahn <span>Fang lord</span></h3>
+    <ul>
+      <li>Kill his 3 Deviate Pythons first (non-elite).</li>
+      <li><span class="tag int">Priority</span>Interrupt <a href="https://www.wowhead.com/forever/spell=8040">Druid's Slumber</a> over Healing Touch. It can hit the healer.</li>
+      <li>Shifts into <a href="https://www.wowhead.com/forever/spell=7965">Cobrahn Serpent Form</a> near death.</li>
+      <li><span class="tag loot">Quest</span><a href="https://www.wowhead.com/forever/item=9738">Gem of Cobrahn</a></li>
+    </ul>
+  </section>
+
+  <section class="boss">
+    <h3>Kresh <span>Wandering turtle</span></h3>
+    <ul>
+      <li>Tank and spank. Hits hard with <a href="https://www.wowhead.com/forever/spell=17261">Bite</a> on the tank.</li>
+      <li>High armor, so casters have the advantage.</li>
+      <li><span class="tag lock">Warlock</span>Shadow damage ignores his armor.</li>
+      <li><span class="tag loot">Quest</span><a href="https://www.wowhead.com/forever/item=6443">Deviate Hide</a> drops from him.</li>
+    </ul>
+  </section>
+
+  <section class="boss">
+    <h3>Lord Pythas <span>Fang lord</span></h3>
+    <ul>
+      <li>Escorted by a Druid of the Fang and a Deviate Shambler. Kill adds first, stun them if you can.</li>
+      <li><a href="https://www.wowhead.com/forever/spell=8147">Thunderclap</a>: AoE damage that slows movement and attack speed.</li>
+      <li><span class="tag int">Interrupt</span>Healing Touch, Lightning Bolt, Slumber.</li>
+      <li><span class="tag loot">Quest</span><a href="https://www.wowhead.com/forever/item=9740">Gem of Pythas</a></li>
+    </ul>
+  </section>
+
+  <section class="boss">
+    <h3>Lord Serpentis <span>Fang lord</span></h3>
+    <ul>
+      <li>Two Druid of the Fang escorts. Adds first, then the boss.</li>
+      <li><span class="tag int">Interrupt</span>Slumber is the one that matters.</li>
+      <li><span class="tag loot">Quest</span><a href="https://www.wowhead.com/forever/item=9741">Gem of Serpentis</a></li>
+    </ul>
+  </section>
+
+  <section class="boss">
+    <h3>Skum <span>Thunder lizard</span></h3>
+    <ul>
+      <li>One mechanic: <a href="https://www.wowhead.com/forever/spell=6254">Chained Bolt</a>. Spread out. Interruptible.</li>
+      <li>Immune to Nature damage.</li>
+      <li><span class="tag lock">Warlock</span>Your shadow and fire spells are unaffected.</li>
+    </ul>
+  </section>
+
+  <section class="boss">
+    <h3>Verdan the Everliving <span>Elemental</span></h3>
+    <ul>
+      <li>Hits very hard. Healers stay on the tank.</li>
+      <li><span class="tag warn">Avoid</span><a href="https://www.wowhead.com/forever/spell=8142">Grasping Vines</a>: roots everyone within 10 yards for 10 sec, plus a 2 sec stun. Not interruptible.</li>
+      <li><span class="tag lock">Warlock</span>Stay at max range.</li>
+    </ul>
+  </section>
+
+  <section class="boss">
+    <h3>Mutanus the Devourer <span>Escort finale</span></h3>
+    <ul>
+      <li>Unlocked after the 4 Fang lords die. Speak to the Disciple of Naralex at the start of the dungeon and escort him.</li>
+      <li>Two add waves (7 oozes and 3 snakes), then the boss emerges.</li>
+      <li><a href="https://www.wowhead.com/forever/spell=8150">Thundercrack</a> stuns nearby players 2 sec. <a href="https://www.wowhead.com/forever/spell=7399">Terrify</a> fears non-tanks 4 sec.</li>
+      <li><span class="tag int">Interrupt</span><a href="https://www.wowhead.com/forever/spell=7967">Naralex's Nightmare</a> (mind control or sleep).</li>
+      <li><span class="tag loot">Quest</span><a href="https://www.wowhead.com/forever/quest=6981">The Glowing Shard</a> drops here.</li>
+    </ul>
+  </section>
+
+  <section class="boss">
+    <h3>Deviate Faerie Dragon <span>Rare</span></h3>
+    <ul>
+      <li>Harmless on its own. It brings a couple of Druids of the Fang, so adds first, then the dragon.</li>
+      <li>Do not pull threat from the tank.</li>
+    </ul>
+  </section>
+
+</div>
+
+<div class="cols">
+
+  <section>
+    <h2>Trash worth respecting</h2>
+    <div class="wrap">
+    <table>
+      <tr><th>Mob</th><th>What it does</th></tr>
+      <tr><td>Druid of the Fang</td><td><a href="https://www.wowhead.com/forever/spell=8040">Druid's Slumber</a> sleeps a random player, healer included. Also <a href="https://www.wowhead.com/forever/spell=9532">Lightning Bolt</a>, <a href="https://www.wowhead.com/forever/spell=5187">Healing Touch</a>, and <a href="https://www.wowhead.com/forever/spell=8041">Serpent Form</a> near death.</td></tr>
+      <tr><td>Deviate Dreadfang</td><td><a href="https://www.wowhead.com/forever/spell=7399">Terrify</a>, <a href="https://www.wowhead.com/forever/spell=17257">Bite</a>, <a href="https://www.wowhead.com/forever/spell=25009">Lightning Breath</a>.</td></tr>
+      <tr><td>Deviate Viper</td><td><a href="https://www.wowhead.com/forever/spell=7947">Localized Toxin</a> on its target. Cleansable.</td></tr>
+      <tr><td>Deviate Shambler</td><td><a href="https://www.wowhead.com/forever/spell=7948">Wild Regeneration</a>. Interruptible.</td></tr>
+      <tr><td>Ravager, Guardian</td><td>Plain physical raptors.</td></tr>
+      <tr><td>Outer cavern elites</td><td>Patrol the way to the portal. Move through with the group.</td></tr>
+    </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>Warlock notes</h2>
+    <ul>
+      <li><span class="tag lock">Fear</span>Use sparingly in the tunnels. A feared mob running into the next pack is the classic way to wipe here.</li>
+      <li><span class="tag lock">Range</span>Stay 10+ yards from Verdan. Keep clear of Pythas's Thunderclap.</li>
+      <li><span class="tag lock">Damage</span>Shadow ignores Kresh's armor and Skum's Nature immunity does not touch you.</li>
+      <li><span class="tag warn">Sleep</span>You are a valid Slumber target. If you are the one asleep, expect the group to carry the pull until it ends.</li>
+      <li><span class="tag warn">Fear</span>Terrify from Dreadfangs and Mutanus will pull you out of position. Kill adds before the boss.</li>
+    </ul>
+  </section>
+
+</div>
+
+<section style="margin-bottom:14px">
+  <h2>Quests and missables</h2>
+  <div class="wrap">
+  <table>
+    <tr><th>Quest</th><th>Status and where it ends</th><th>Watch out for</th></tr>
+    <tr class="quest-row"><td><a href="https://www.wowhead.com/forever/quest=914">Leaders of the Fang</a></td><td>Kill the 4 Fang lords, loot all 4 gems. Turn in to Nara Wildmane, Elder Rise, Thunder Bluff.</td><td>Loot each gem from the body: <a href="https://www.wowhead.com/forever/item=9739">Anacondra</a>, <a href="https://www.wowhead.com/forever/item=9738">Cobrahn</a>, <a href="https://www.wowhead.com/forever/item=9740">Pythas</a>, <a href="https://www.wowhead.com/forever/item=9741">Serpentis</a>.</td></tr>
+    <tr class="quest-row"><td><a href="https://www.wowhead.com/forever/quest=1487">Deviate Eradication</a></td><td>Kill 7 each of Ravager, Viper, Shambler, Dreadfang. Ebru, hidden cave above the entrance (about 46.4, 33.7).</td><td>Dreadfangs and Shamblers are the ones groups skip. Check your counts before Mutanus.</td></tr>
+    <tr class="quest-row"><td><a href="https://www.wowhead.com/forever/quest=1486">Deviate Hides</a></td><td>20 Deviate Hides. Nalpak, same cave as Ebru. Reach it by dropping from the mountain over the skull's left eye.</td><td>Hides come from beasts inside and outside, and Kresh drops one. Round-robin loot means a second run.</td></tr>
+    <tr class="quest-row"><td><a href="https://www.wowhead.com/forever/quest=962">Serpentbloom</a></td><td>10 Serpentbloom. Turn in to Apothecary Zamah, Thunder Bluff.</td><td>Sources disagree on whether the plants are only inside. Pick them as you see them.</td></tr>
+    <tr class="quest-row"><td><a href="https://www.wowhead.com/forever/quest=1491">Smart Drinks</a></td><td>6 Wailing Essence. Mebok Mizzyrix, Ratchet.</td><td>Often needs a second run. Drop source not confirmed in the guides I checked.</td></tr>
+    <tr class="quest-row"><td><a href="https://www.wowhead.com/forever/quest=959">Trouble at the Docks</a></td><td>99-Year-Old Port. Crane Operator Bigglefuzz, Ratchet.</td><td>Drop source not confirmed in the guides I checked. Check the quest tooltip.</td></tr>
+    <tr class="quest-row"><td><a href="https://www.wowhead.com/forever/quest=6981">The Glowing Shard</a></td><td>Drops from Mutanus. Leads on to Ratchet.</td><td>Skip the escort and you skip the shard.</td></tr>
+  </table>
+  </div>
+</section>
+
+<footer>
+  Sources: <a href="https://www.method.gg/wow-forever/dungeons/wailing-caverns">Method</a>, <a href="https://www.warcrafttavern.com/forever/guides/wailing-caverns/">Warcraft Tavern dungeon guide</a>, <a href="https://www.warcrafttavern.com/forever/guides/wailing-caverns-quests/">Warcraft Tavern quests</a>, <a href="https://www.icy-veins.com/wow-forever/wailing-caverns-quests">Icy Veins quests</a>. Warlock notes are my own advice, not from those guides. Icons and tooltips provided by Wowhead.
+</footer>
+
+</div>
+</body>
+</html>
