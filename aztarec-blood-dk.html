@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Azta'rec ?? Solo: Blood DK</title>
+<script>const whTooltips = {colorLinks: true, iconizeLinks: true, renameLinks: false};</script>
+<script src="https://wow.zamimg.com/js/tooltips.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* Azta'rec ?? solo card for Kennylogouts (Blood). Venom green on void black, crimson for Blood. */
+:root{--bg:#0d0b12;--panel:#17141f;--line:#2c2638;--ink:#e9e4f2;--dim:#a79fb8;--venom:#7fd94b;--void:#a77bff;--blood:#e0414f;--gold:#f2c14e}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif}
+.wrap{max-width:1000px;margin:0 auto;padding:24px 16px 48px}
+h1{font:700 clamp(26px,4vw,38px)/1.1 Cinzel,serif;margin:0 0 4px;color:var(--venom)}
+h2{font:700 19px/1.2 Cinzel,serif;margin:0 0 10px;color:var(--gold)}
+.sub{color:var(--dim);margin:0 0 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.full{grid-column:1/-1}
+ul{margin:0;padding-left:18px}li{margin:4px 0}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--dim);font-weight:600}
+.n{color:var(--gold);font-weight:700;white-space:nowrap}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:1px 7px;border-radius:99px;margin-left:4px}
+.must{background:#4a1520;color:#ff9aa4}.dodge{background:#1f3a14;color:#b6f28f}.def{background:#3a2a10;color:#ffd78a}
+.note{color:var(--dim);font-size:13px}
+pre{background:#0a0910;border:1px solid var(--line);border-radius:8px;padding:10px 12px;overflow-x:auto;font-size:13px;margin:6px 0 4px;color:#d6f5c3}
+.mk{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:middle;margin-right:4px}
+.seq{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+.seq span{background:#221d2c;border:1px solid var(--line);border-radius:6px;padding:4px 10px;font-weight:700}
+a{color:var(--void)}
+@media (max-width:600px){th:nth-child(3),td:nth-child(3){display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Azta'rec ?? Solo</h1>
+<p class="sub">Let Me Solo Him: Azta'rec, Venomfall Deeps. Kennylogouts, Blood, about 324 ilvl. Due before the next delve season (likely 12.2).</p>
+
+<div class="grid">
+
+<div class="card">
+<h2>Before the pull</h2>
+<ul>
+<li><b>Unlock:</b> ?? needs a clean high-tier delve clear (guides split on Tier 10 vs 11). Check the entrance.</li>
+<li><b>Valeera:</b> Healer. Poison: Phantasmal Spore Toxin or Soulthirst Venom. Combat: Corrosive Bilespear or Viperwind Idol. Utility: Soul-Cracking Dreamcatcher or Dundun's Favor.</li>
+<li><b>Codex:</b> Accursed Poison (can auto-interrupt Soul Extinction) plus Virulent Mucus, Lithic Plumage or Plague of Corrosion.</li>
+<li><b>Weapon:</b> keep Rune of Sanguination on <a href="https://www.wowhead.com/item=237846">Blood Knight's Warblade</a>. Solo, a free heal at low health is worth more than damage.</li>
+<li><b>Talents:</b> your saved <i>Nullaeus</i> loadout was built for last season's solo nemesis. Start there, not the M+ build.</li>
+<li><b>Potion</b> for the 90% Echo. Place your four world markers.</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Main phase loop</h2>
+<p class="note" style="margin-top:0">Fixed order, repeats until 90 / 60 / 30%. Pull him off center, facing the wall.</p>
+<table>
+<tr><th>#</th><th>Ability</th><th>Your answer</th></tr>
+<tr><td class="n">1</td><td>Noxious Bile <span class="tag dodge">dodge</span></td><td>Sidestep after the cone commits. Leave pools near the wall, never the center.</td></tr>
+<tr><td class="n">2</td><td>Void Toxin</td><td>Magic DoT, cuts your Shadow damage. Let Valeera dispel; <a href="https://www.wowhead.com/spell=48707">Anti-Magic Shell</a> soaks it. Do not kick it.</td></tr>
+<tr><td class="n">3</td><td>Soul Extinction <span class="tag must">kick</span></td><td><a href="https://www.wowhead.com/spell=47528">Mind Freeze</a> every time. Lethal if it lands.</td></tr>
+<tr><td class="n">4</td><td>Venom Storm <span class="tag dodge">dodge</span></td><td>Face the wave, walk through the gap. Pause DPS if waves are still out near an intermission.</td></tr>
+<tr><td class="n">5</td><td>Serpent's Strike <span class="tag def">defensive</span></td><td>Tank-only physical, reportedly ~1.5M on ??. See defensives.</td></tr>
+</table>
+</div>
+
+<div class="card">
+<h2>Serpent's Strike plan</h2>
+<p style="margin-top:0">One answer ready for every Strike, and never two used on the same one.</p>
+<ul>
+<li><a href="https://www.wowhead.com/spell=49998">Death Strike</a> just <i>before</i> it: Blood Shield absorbs physical. Again after to heal back.</li>
+<li>Bone Shield topped up with <a href="https://www.wowhead.com/spell=195182">Marrowrend</a> going in.</li>
+<li>Rotate majors: <a href="https://www.wowhead.com/spell=55233">Vampiric Blood</a>, <a href="https://www.wowhead.com/spell=48792">Icebound Fortitude</a>, <a href="https://www.wowhead.com/spell=49028">Dancing Rune Weapon</a> (parry, if the hit can be parried).</li>
+<li><a href="https://www.wowhead.com/spell=194679">Rune Tap</a> charges fill gaps.</li>
+<li>Out of majors? Back off DPS and let cooldowns return before the next 30%.</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Intermission: Sermon of Ula'tek</h2>
+<ul>
+<li>Drift toward center at <b>91 / 61 / 31%</b> so you are not caught out.</li>
+<li>Telegraphed blasts hit three of four quadrants. Stand in the clean one. Then the same order repeats with <b>no telegraph</b>.</li>
+</ul>
+<div class="seq"><span>90%: 5 spots</span><span>60%: 6 spots</span><span>30%: 7 spots</span></div>
+<ul>
+<li><b>Echo of Azta'rec</b> spawns each time with the boss's kit. The boss takes ~90% less damage while it lives. Burst it down between moves; potion at 90%.</li>
+<li>Echo's Soul Extinction: <a href="https://www.wowhead.com/spell=221562">Asphyxiate</a> or <a href="https://www.wowhead.com/spell=49576">Death Grip</a> it. The boss is CC immune, so Mind Freeze stays reserved for him.</li>
+<li>Movement: <a href="https://www.wowhead.com/spell=48265">Death's Advance</a> or <a href="https://www.wowhead.com/spell=212552">Wraith Walk</a> if a safe spot is across the room.</li>
+</ul>
+</div>
+
+<div class="card full">
+<h2>Memory game: addon or by hand</h2>
+<p style="margin-top:0"><b>Verdict: use the addon, plus the marker macro.</b> SnakeSays and Azta'rec Helper used to record and replay the pattern automatically; Blizzard hotfixed that. Both now act as a keybound grid: you press the quadrant as each telegraph resolves, and it plays the sequence back with audio and an arrow. Bind the four inputs to keys you can hit while moving. One commenter reports the Helper sometimes misreads your starting position, so trust your markers over the arrow if they disagree.</p>
+<p>By hand: match marker colours to the addon, type the first letter of each safe quadrant into chat as you go (b, p, r, y), then read it back during the replay.</p>
+<p class="note">Markers used here: <span class="mk" style="background:#3a7bff"></span>Blue <span class="mk" style="background:#a24bff"></span>Purple <span class="mk" style="background:#ff3a3a"></span>Red <span class="mk" style="background:#ffd23a"></span>Yellow. Pick one as your fixed "south" anchor.</p>
+</div>
+
+<div class="card">
+<h2>Macro: quadrant markers</h2>
+<p class="note" style="margin-top:0">Hover the quadrant, press with the modifier. Check the colours on first use.</p>
+<pre>/wm [mod:shift,@cursor] 1
+/wm [mod:ctrl,@cursor] 3
+/wm [mod:alt,@cursor] 4
+/wm [nomod,@cursor] 5</pre>
+<p class="note">Shift Blue, Ctrl Purple, Alt Red, plain Yellow. Clear with <code>/cwm all</code>.</p>
+</div>
+
+<div class="card">
+<h2>Macro: kick the boss from anywhere</h2>
+<p class="note" style="margin-top:0">Focus Azta'rec on pull, then target the Echo freely.</p>
+<pre>#showtooltip Mind Freeze
+/cast [@focus,harm,nodead][] Mind Freeze</pre>
+<pre>/focus [@mouseover,exists][]</pre>
+</div>
+
+<div class="card">
+<h2>Macro: control the Echo</h2>
+<p class="note" style="margin-top:0">Mouseover the Echo, keep your target where it is.</p>
+<pre>#showtooltip Asphyxiate
+/cast [@mouseover,harm,nodead][] Asphyxiate</pre>
+<pre>#showtooltip Death Grip
+/cast [@mouseover,harm,nodead][] Death Grip</pre>
+</div>
+
+<div class="card">
+<h2>Gear notes</h2>
+<ul>
+<li>Average about 324, above the 287 to 305 range players report killing it at.</li>
+<li>Trinkets: <a href="https://www.wowhead.com/item=274498">Spirit Ward</a> and <a href="https://www.wowhead.com/item=250228">Resonant Bellowstone</a> equipped; <a href="https://www.wowhead.com/item=265657">Fiber of Living Agony</a> in bags. Sim or test which keeps you alive through a Strike.</li>
+<li>If magic damage is what kills you, Rune of Spellwarding is the swap to try.</li>
+</ul>
+</div>
+
+</div>
+<p class="note" style="margin-top:20px">Sources: Wowhead, Icy Veins, Method and ConquestCapped Azta'rec guides and Wowhead comments, Dec 2026. Tooltips by Wowhead.</p>
+</div>
+</body>
+</html>
