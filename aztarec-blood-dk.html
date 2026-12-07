@@ -50,7 +50,7 @@ a{color:var(--void)}
 <li><b>Codex:</b> Accursed Poison (can auto-interrupt Soul Extinction) plus Virulent Mucus, Lithic Plumage or Plague of Corrosion.</li>
 <li><b>Weapon:</b> keep Rune of Sanguination on <a href="https://www.wowhead.com/item=237846">Blood Knight's Warblade</a>. Solo, a free heal at low health is worth more than damage.</li>
 <li><b>Talents:</b> your saved <i>Nullaeus</i> loadout was built for last season's solo nemesis. Start there, not the M+ build.</li>
-<li><b>Potion</b> for the 90% Echo. Place your four world markers.</li>
+<li><b>Potion</b> for the 90% Echo. Place your four world markers. SnakeSays voice at 100.</li>
 </ul>
 </div>
 
@@ -94,20 +94,26 @@ a{color:var(--void)}
 </div>
 
 <div class="card full">
-<h2>Memory game: addon or by hand</h2>
-<p style="margin-top:0"><b>Verdict: use the addon, plus the marker macro.</b> SnakeSays and Azta'rec Helper used to record and replay the pattern automatically; Blizzard hotfixed that. Both now act as a keybound grid: you press the quadrant as each telegraph resolves, and it plays the sequence back with audio and an arrow. Bind the four inputs to keys you can hit while moving. One commenter reports the Helper sometimes misreads your starting position, so trust your markers over the arrow if they disagree.</p>
-<p>By hand: match marker colours to the addon, type the first letter of each safe quadrant into chat as you go (b, p, r, y), then read it back during the replay.</p>
-<p class="note">Markers used here: <span class="mk" style="background:#3a7bff"></span>Blue <span class="mk" style="background:#a24bff"></span>Purple <span class="mk" style="background:#ff3a3a"></span>Red <span class="mk" style="background:#ffd23a"></span>Yellow. Pick one as your fixed "south" anchor.</p>
+<h2>Memory game: SnakeSays, by ear</h2>
+<p style="margin-top:0"><b>What actually won the kill:</b> turn the SnakeSays voice volume up to <b>100</b> (the default is very quiet) and follow the spoken colour like a raid call. Keep your eyes on the room, the boss and the Echo.</p>
+<ul>
+<li><b>Showing half:</b> step into the clear quadrant and press its colour on the board (or a modifier bind). One press per wave.</li>
+<li><b>Silent repeat:</b> the colour is called as each wave's cast <i>starts</i>; the blast lands when that cast ends. Move the moment you hear it.</li>
+<li><b>Skip the timeline.</b> Glancing up at it costs you Soul Extinction kicks. If you do read it: the marker under the bar is where to be <i>now</i>, and the blast lands when the bar reaches the <i>next</i> marker. <code>/ss timeline off</code> hides it.</li>
+<li>No voice at all? <code>/ss sound</code> tests it, <code>/ss status</code> counts installed TTS voices, and the game's Text to Speech volume must be up. DBM's voice pack is an alternative in the settings.</li>
+<li>Practice anywhere with <code>/ss sim 5</code> (or 6, 7).</li>
+</ul>
+<p class="note">Markers: <span class="mk" style="background:#3a7bff"></span>Blue <span class="mk" style="background:#f2f2f2"></span>White <span class="mk" style="background:#ff3a3a"></span>Red <span class="mk" style="background:#ffd23a"></span>Yellow. Set them near the center, just inside each quadrant, so all four are on screen at once. White replaces purple, which blurs with red under a colorblind filter. Green on green floor? Try a colorblind filter in Accessibility, at partial strength.</p>
 </div>
 
 <div class="card">
 <h2>Macro: quadrant markers</h2>
 <p class="note" style="margin-top:0">Hover the quadrant, press with the modifier. Check the colours on first use.</p>
 <pre>/wm [mod:shift,@cursor] 1
-/wm [mod:ctrl,@cursor] 3
+/wm [mod:ctrl,@cursor] 8
 /wm [mod:alt,@cursor] 4
 /wm [nomod,@cursor] 5</pre>
-<p class="note">Shift Blue, Ctrl Purple, Alt Red, plain Yellow. Clear with <code>/cwm all</code>.</p>
+<p class="note">Shift Blue, Ctrl White, Alt Red, plain Yellow. Clear with <code>/cwm all</code>.</p>
 </div>
 
 <div class="card">
